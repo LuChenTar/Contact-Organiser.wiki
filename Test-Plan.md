@@ -6,14 +6,14 @@ The email has the formatting of “user@abc.com” which means it must contain �
 The birthday has to satisfy the rule of natural calendar date.
     
 **a. If a year which is not a leap year(365 days)**
-        1. for month January, March, May, July, August, October, December, they have 31 days.
-        2. for month April, June, September, November, they have 30 days.
-        3. for month February, it has 28 days.
+        ⋅⋅* for month January, March, May, July, August, October, December, they have 31 days.
+        ⋅⋅* for month April, June, September, November, they have 30 days.
+        ⋅⋅* for month February, it has 28 days.
 
 **b. If a year which is a leap year(366 days)**
-        1. for month January, March, May, July, August, October, December, they have 31 days.
-        2. for month April, June, September, November, they have 30 days.
-        3. for month February, it has 29 days.
+        ⋅⋅* for month January, March, May, July, August, October, December, they have 31 days.
+        ⋅⋅* for month April, June, September, November, they have 30 days.
+        ⋅⋅* for month February, it has 29 days.
 + The birthday has to satisfy the formatting of dd/mm/yyyy which mean it has to be 8 digits.
 
 ######Test Plan:
