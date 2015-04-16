@@ -9,6 +9,7 @@ The birthday has to satisfy the rule of natural calendar date.
         1). for month January, March, May, July, August, October, December, they have 31 days.
         2). for month April, June, September, November, they have 30 days.
         3). for month February, it has 28 days.
+
 **b. If a year which is a leap year(366 days)**
         1). for month January, March, May, July, August, October, December, they have 31 days.
         2). for month April, June, September, November, they have 30 days.
